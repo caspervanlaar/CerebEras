@@ -35,13 +35,13 @@ Now you, dear reader, probably think why would one set such Draconian rules on o
 
 
 
-**1. Bounded loops**
+### 1. Bounded loops
 
 **Rule**: Every loop has a hard maximum iteration count. Use for step in range(MAX_STEPS). Any while needs a counter checked against a named constant, and hitting the cap raises an error. Solvers and training loops take an explicit max_iter and fail loudly if they reach it.\
 **Check:** A custom lint or AST script that flags unbounded while loops.\
 **Plain English:** Nothing can run forever. A loop that hits its limit tells you immediately.
 
-**2. Fixed memory in the core loop**
+## 2. Fixed memory in the core loop
 
 Rule: Inside the simulation or training step, shapes are static. Allocate weights, spike buffers, delay lines and state once at init, and reuse them with in-place ops or out=. Avoid data-dependent shapes (nonzero, boolean-mask indexing). Use fixed-k top-k for sparsity, and give event queues a hard maximum size with an explicit overflow error.
 Check: jax.jit or torch.compile(fullgraph=True) on the core step, plus a test that GPU memory is flat after warmup. Hot path only.
