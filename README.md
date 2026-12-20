@@ -54,8 +54,7 @@ Now you, dear reader, probably think why would one set such Draconian rules on o
 
 ### 4. Smallest scope
 
-**Rule**: Variables are local, with no mutable module-level globals. Config lives in frozen dataclasses, constants are `Final`, and names are never reused for different meanings.
-\ **Check**: Ruff `PLW0603` and `PLW2901`, plus a type checker.
+**Rule**: Variables are local, with no mutable module-level globals. Config lives in frozen dataclasses, constants are `Final`, and names are never reused for different meanings. \ **Check**: Ruff `PLW0603` and `PLW2901`, plus a type checker.
 \ **Plain English**: Keep each value visible only where it's needed, so bugs have fewer places to hide.
 
 ### 5. Check results, validate inputs
