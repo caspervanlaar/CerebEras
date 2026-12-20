@@ -5,13 +5,17 @@ This project aims to build a functional model of the cerebellum and its connecti
 
 
 ## Code format
-In the day and age of agents doing most of the programming one can finds oneself overwhelmed by the amount and near duplications of ones code. Hence I have been looking for ways to prevent my code becoming big heap of (unedible) spaghetti. By chance I stumbled upon the power of ten - rules for developing safety critical code, by gerard j. holzmann. As the lead software engineer gerard basically formulated ten rules for C programmers at NASA/JPL labaratory for reliable software[1]. such that probes and rovers can't ever be stuck by unsafe code. To quote the man himself: 
+In the day and age of agents doing most of the programming one can finds oneself overwhelmed by the amount and near duplications of ones code. Hence I have been looking for ways to prevent my code becoming big heap of (unedible) spaghetti. By chance I stumbled upon the power of ten - rules for developing safety critical code, by gerard j. holzmann. As the lead software engineer gerard basically formulated ten rules for C programmers at NASA/JPL labaratory for reliable software[<a name="1"></a>]. such that probes and rovers can't ever be stuck by unsafe code. To quote the man himself: 
 
-    _"A verifiable set of well-chosen coding rules could, however, make criticalsoftware components more thoroughly analyzable, for properties that go beyond compliance with the set of rules itself. To be effective, though, the set of rules has to be small, and must be clear enough that it can easily be understood and remembered. The rules will have to be specific enough that they can be checked mechanically "_
+    "A verifiable set of well-chosen coding rules could, however, make criticalsoftware components
+     more thoroughly analyzable, for properties that go beyond compliance with the set of rules itself.
+      To be effective, though, the set of rules has to be small, and must be clear enough that it can 
+      easily be understood and remembered. The rules will have to be specific enough that they can 
+      be checked mechanically "
 
 with some anecdotal evidence of its working:
 
-    > "These ten rules are being used experimentally at JPL in the writing of mission critical
+    "These ten rules are being used experimentally at JPL in the writing of mission critical
     software, with encouraging results. After overcoming a healthy initial reluctance to live
     within such strict confines, developers often find that compliance with the rules does tend
     to benefit code clarity, analyzability, and code safety. The rules lessen the burden on the
@@ -25,7 +29,11 @@ with some anecdotal evidence of its working:
     second-nature and not using them becomes unimaginable."
 
 
-Now you, dear reader, probably think why would one set such Draconian rules on oneself for a modeling project in neuroscience.  If you're not even programming something that is mission ciritical. You can just itereate through your mistakes after doing an expirement. For godsake half the rules don't even apply to a python programmer as these rules are made for C programmers. I hear you and i fully agree that is why I added some rules and deleted some others. Without further or due these are the rules i came up for myself:
+Now you, dear reader, probably think why would one set such Draconian rules on oneself for a modeling project in neuroscience.  If you're not even programming something that is mission ciritical. You can just itereate through your mistakes after doing an expirement. For godsake half the rules don't even apply to a python programmer as these rules are made for C programmers. I hear you and i fully agree that is why I added some rules and deleted some others. Without further ado below are a mix rules for this project:
+
+# Rules set
+
+
 
 1. Bounded loops
 
@@ -91,7 +99,7 @@ Plain English: Keep each function small enough to read in one go and check as a 
 
 
 
-[1] The Power of Ten –
+[1](#1) The Power of Ten –
 Rules for Developing Safety Critical Code1
 Gerard J. Holzmann
 NASA/JPL Laboratory for Reliable Software
