@@ -37,9 +37,9 @@ Now you, dear reader, probably think why would one set such Draconian rules on o
 
 **1. Bounded loops**
 
-Rule: Every loop has a hard maximum iteration count. Use for step in range(MAX_STEPS). Any while needs a counter checked against a named constant, and hitting the cap raises an error. Solvers and training loops take an explicit max_iter and fail loudly if they reach it.
-Check: A custom lint or AST script that flags unbounded while loops.
-Plain English: Nothing can run forever. A loop that hits its limit tells you immediately.
+**Rule**: Every loop has a hard maximum iteration count. Use for step in range(MAX_STEPS). Any while needs a counter checked against a named constant, and hitting the cap raises an error. Solvers and training loops take an explicit max_iter and fail loudly if they reach it.\
+**Check:** A custom lint or AST script that flags unbounded while loops.\
+**Plain English:** Nothing can run forever. A loop that hits its limit tells you immediately.
 
 **2. Fixed memory in the core loop**
 
