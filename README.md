@@ -15,18 +15,18 @@ In the day and age of agents doing most of the programming one can finds oneself
 
 with some anecdotal evidence of its working:
 
-    "These ten rules are being used experimentally at JPL in the writing of mission critical
-    software, with encouraging results. After overcoming a healthy initial reluctance to live
-    within such strict confines, developers often find that compliance with the rules does tend
-    to benefit code clarity, analyzability, and code safety. The rules lessen the burden on the
-    developer and tester to establish key properties of the code (e.g., termination or
-    boundedness, safe use of memory and stack, etc.) by other means. If the rules seem
-    Draconian at first, bear in mind that they are meant to make it possible to check code
-    where very literally your life may depend on its correctness: code that is used to control
-    the airplane that you fly on, the nuclear power plant a few miles from where you live, or
-    the spacecraft that carries astronauts into orbit. The rules act like the seat-belt in your car:
-    initially they are perhaps a little uncomfortable, but after a while their use becomes
-    second-nature and not using them becomes unimaginable."
+>These ten rules are being used experimentally at JPL in the writing of mission critical
+>software, with encouraging results. After overcoming a healthy initial reluctance to live
+>within such strict confines, developers often find that compliance with the rules does tend
+>to benefit code clarity, analyzability, and code safety. The rules lessen the burden on the
+>developer and tester to establish key properties of the code (e.g., termination or
+>boundedness, safe use of memory and stack, etc.) by other means. If the rules seem
+>Draconian at first, bear in mind that they are meant to make it possible to check code
+>where very literally your life may depend on its correctness: code that is used to control
+>the airplane that you fly on, the nuclear power plant a few miles from where you live, or
+>the spacecraft that carries astronauts into orbit. The rules act like the seat-belt in your car:
+>initially they are perhaps a little uncomfortable, but after a while their use becomes
+>second-nature and not using them becomes unimaginable."
 
 
 Now you, dear reader, probably think why would one set such Draconian rules on oneself for a modeling project in neuroscience.  If you're not even programming something that is mission ciritical. You can just itereate through your mistakes after doing an expirement. For godsake half the rules don't even apply to a python programmer as these rules are made for C programmers. I hear you and i fully agree that is why I added some rules and deleted some others. Without further ado below are a mix rules for this project:
