@@ -91,7 +91,7 @@ Now you, dear reader, probably think why would one set such Draconian rules on o
 
 **Rule:** No function longer than 60 statements. Also cap cyclomatic complexity at about 10, so a short function can’t be a tangle of branches. Split long steps into separate functions that can each be tested alone.  
 **Check:** Ruff `PLR0915` (too many statements) and `C901` (complexity), configured in `pyproject.toml`.  
-**Plain English:** Keep each function small enough to read in one go and check as a unit. A long function is usually several steps that should be separate and separately testable.
+**Plain English:** Keep each function small enough to read in one go and check as a unit. A long function is usually several steps that should be separate and separately testable.ptyh-
 
 [1] The Power of Ten –
 Rules for Developing Safety Critical Code1
